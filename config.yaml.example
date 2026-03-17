@@ -1,0 +1,27 @@
+telegram:
+  token: "YOUR_BOT_TOKEN"        # @BotFather에서 발급
+  chat_id: "YOUR_CHAT_ID"        # getUpdates로 확인 (아래 안내 참고)
+
+dart:
+  api_key: "YOUR_DART_API_KEY"   # https://opendart.fss.or.kr 에서 발급
+
+# 관심 종목 (ticker: 6자리 종목코드, name: 표시명)
+watchlist:
+  - ticker: "005930"
+    name: "삼성전자"
+  - ticker: "000660"
+    name: "SK하이닉스"
+  - ticker: "035420"
+    name: "NAVER"
+
+# 뉴스 알림 키워드
+news_keywords:
+  - "HBF"
+  - "HBM"
+  - "삼성전자"
+  - "SK하이닉스"
+
+# chat_id 확인 방법:
+# 1. 봇에게 텔레그램으로 아무 메시지 전송
+# 2. config.yaml의 chat_id를 비워두고 python main.py 실행
+# 3. 출력된 id 값을 chat_id에 입력

@@ -1,0 +1,36 @@
+# 실제 설정 파일 (API 키, 토큰 포함) — 절대 커밋 금지
+config.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 가상환경
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code 내부 설정
+.claude/
+
+# 로그
+*.log
